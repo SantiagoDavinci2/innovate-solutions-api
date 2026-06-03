@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Servicio de Autenticación - Panel de Control</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>¡Bienvenido a tu Panel de Control, {{ username }}!</h1>
+
+        <div class="dashboard-info">
+            <h2>Detalles de tu Perfil</h2>
+            {% if user_details %}
+                {% if user_details.error %}
+                    <p class="error-message">Error: {{ user_details.message }}</p>
+                {% else %}
+                    <p><strong>Correo Electrónico:</strong> {{ user_details.email }}</p>
+                    <p><strong>Nombre Completo:</strong> {{ user_details.name }}</p>
+                {% endif %}
+            {% else %}
+                <p>Cargando detalles del usuario...</p>
+            {% endif %}
+        </div>
+
+        <ul>
+            <li><a href="{{ url_for('auth.logout') }}">Cerrar Sesión</a></li>
+            <li><a href="{{ url_for('auth.index') }}">Volver a Inicio</a></li>
+        </ul>
+    </div>
+</body>
+</html>

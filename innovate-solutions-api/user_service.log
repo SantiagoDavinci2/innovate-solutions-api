@@ -1,0 +1,78 @@
+2025-12-20 18:57:38,661 - WARNING -  * Debugger is active!
+2025-12-20 18:57:38,668 - INFO -  * Debugger PIN: 351-228-393
+2025-12-20 18:59:38,860 - INFO -  * Detected change in 'C:\\Users\\ghian\\Desktop\\Plataformas y desarrollo parcial 2\\innovate-solutions-api\\user_service\\app.py', reloading
+2025-12-20 18:59:39,676 - WARNING -  * Debugger is active!
+2025-12-20 18:59:39,682 - INFO -  * Debugger PIN: 351-228-393
+2025-12-20 19:01:23,471 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5001
+2025-12-20 19:01:23,473 - INFO - [33mPress CTRL+C to quit[0m
+2025-12-20 19:01:23,474 - INFO -  * Restarting with stat
+2025-12-20 19:01:23,690 - WARNING -  * Debugger is active!
+2025-12-20 19:01:23,692 - INFO -  * Debugger PIN: 351-228-393
+2025-12-20 19:02:42,637 - INFO - User testuser profile created successfully in user_service.
+2025-12-20 19:02:42,638 - INFO - 127.0.0.1 - - [20/Dec/2025 19:02:42] "[35m[1mPOST /users HTTP/1.1[0m" 201 -
+2025-12-20 19:03:09,147 - INFO - User testuser retrieved profile for testuser.
+2025-12-20 19:03:09,148 - INFO - 127.0.0.1 - - [20/Dec/2025 19:03:09] "GET /users/testuser HTTP/1.1" 200 -
+2025-12-20 19:09:07,092 - INFO -  * Detected change in 'C:\\Users\\ghian\\Desktop\\Plataformas y desarrollo parcial 2\\innovate-solutions-api\\auth_service\\config.py', reloading
+2025-12-20 19:09:07,174 - INFO -  * Restarting with stat
+2025-12-20 19:09:07,931 - WARNING -  * Debugger is active!
+2025-12-20 19:09:07,938 - INFO -  * Debugger PIN: 351-228-393
+2025-12-20 19:10:45,517 - INFO - Admin user admin retrieved all user profiles.
+2025-12-20 19:10:45,519 - INFO - 127.0.0.1 - - [20/Dec/2025 19:10:45] "GET /users HTTP/1.1" 200 -
+2025-12-20 19:16:18,097 - INFO -  * Detected change in 'C:\\Users\\ghian\\Desktop\\Plataformas y desarrollo parcial 2\\innovate-solutions-api\\auth_service\\app.py', reloading
+2025-12-20 19:16:18,186 - INFO -  * Restarting with stat
+2025-12-20 19:16:18,863 - WARNING -  * Debugger is active!
+2025-12-20 19:16:18,869 - INFO -  * Debugger PIN: 351-228-393
+2025-12-20 19:16:44,584 - INFO -  * Detected change in 'C:\\Users\\ghian\\Desktop\\Plataformas y desarrollo parcial 2\\innovate-solutions-api\\user_service\\app.py', reloading
+2025-12-20 19:16:44,657 - INFO -  * Restarting with stat
+2025-12-20 19:16:45,385 - WARNING -  * Debugger is active!
+2025-12-20 19:16:45,388 - INFO -  * Debugger PIN: 351-228-393
+2025-12-20 19:17:15,503 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5001
+2025-12-20 19:17:15,503 - INFO - [33mPress CTRL+C to quit[0m
+2025-12-20 19:17:15,504 - INFO -  * Restarting with stat
+2025-12-20 19:17:15,733 - WARNING -  * Debugger is active!
+2025-12-20 19:17:15,735 - INFO -  * Debugger PIN: 351-228-393
+2025-12-20 19:18:26,653 - INFO -  * Detected change in 'C:\\Users\\ghian\\Desktop\\Plataformas y desarrollo parcial 2\\innovate-solutions-api\\user_service\\app.py', reloading
+2025-12-20 19:18:26,739 - INFO -  * Restarting with stat
+2025-12-20 19:18:27,597 - WARNING -  * Debugger is active!
+2025-12-20 19:18:27,607 - INFO -  * Debugger PIN: 351-228-393
+2025-12-21 14:51:05,768 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5001
+2025-12-21 14:51:05,769 - INFO - [33mPress CTRL+C to quit[0m
+2025-12-21 14:51:05,771 - INFO -  * Restarting with stat
+2025-12-21 14:51:06,236 - WARNING -  * Debugger is active!
+2025-12-21 14:51:06,242 - INFO -  * Debugger PIN: 351-228-393
+2025-12-21 15:07:04,781 - INFO -  * Detected change in 'C:\\Users\\ghian\\Desktop\\Plataformas y desarrollo parcial 2\\innovate-solutions-api\\auth_service\\routes.py', reloading
+2025-12-21 15:07:05,076 - INFO -  * Restarting with stat
+2025-12-21 15:07:06,044 - WARNING -  * Debugger is active!
+2025-12-21 15:07:06,054 - INFO -  * Debugger PIN: 351-228-393
+2025-12-21 15:15:02,252 - ERROR - Not Found: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-12-21 15:15:02,257 - INFO - 127.0.0.1 - - [21/Dec/2025 15:15:02] "[33mPOST /users HTTP/1.1[0m" 404 -
+2025-12-21 15:16:31,711 - ERROR - Not Found: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-12-21 15:16:31,712 - INFO - 127.0.0.1 - - [21/Dec/2025 15:16:31] "[33mPOST /users HTTP/1.1[0m" 404 -
+2025-12-21 18:26:28,148 - INFO -  * Detected change in 'C:\\Users\\ghian\\Desktop\\Plataformas y desarrollo parcial 2\\innovate-solutions-api\\auth_service\\routes.py', reloading
+2025-12-21 18:26:28,411 - INFO -  * Restarting with stat
+2025-12-21 18:26:29,260 - WARNING -  * Debugger is active!
+2025-12-21 18:26:29,269 - INFO -  * Debugger PIN: 351-228-393
+2025-12-21 18:27:25,587 - ERROR - Not Found: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-12-21 18:27:25,589 - INFO - 127.0.0.1 - - [21/Dec/2025 18:27:25] "[33mPOST /users HTTP/1.1[0m" 404 -
+2025-12-21 21:23:55,939 - INFO -  * Detected change in 'C:\\Users\\ghian\\Desktop\\Plataformas y desarrollo parcial 2\\innovate-solutions-api\\user_service\\routes.py', reloading
+2025-12-21 21:23:56,177 - INFO -  * Restarting with stat
+2025-12-21 21:23:56,878 - WARNING -  * Debugger is active!
+2025-12-21 21:23:56,883 - INFO -  * Debugger PIN: 351-228-393
+2025-12-21 21:25:32,967 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5001
+2025-12-21 21:25:32,967 - INFO - [33mPress CTRL+C to quit[0m
+2025-12-21 21:25:32,968 - INFO -  * Restarting with stat
+2025-12-21 21:25:33,205 - WARNING -  * Debugger is active!
+2025-12-21 21:25:33,207 - INFO -  * Debugger PIN: 351-228-393
+2025-12-21 21:25:42,329 - INFO -  * Detected change in 'C:\\Users\\ghian\\Desktop\\Plataformas y desarrollo parcial 2\\innovate-solutions-api\\user_service\\routes.py', reloading
+2025-12-21 21:25:42,388 - INFO -  * Restarting with stat
+2025-12-21 21:25:42,791 - WARNING -  * Debugger is active!
+2025-12-21 21:25:42,794 - INFO -  * Debugger PIN: 351-228-393
+2025-12-21 21:27:22,412 - INFO - 127.0.0.1 - - [21/Dec/2025 21:27:22] "[35m[1mPOST /users HTTP/1.1[0m" 201 -
+2025-12-21 23:51:31,160 - INFO -  * Detected change in 'C:\\Users\\ghian\\Desktop\\Plataformas y desarrollo parcial 2\\innovate-solutions-api\\user_service\\routes.py', reloading
+2025-12-21 23:51:31,602 - INFO -  * Restarting with stat
+2025-12-21 23:51:33,161 - WARNING -  * Debugger is active!
+2025-12-21 23:51:33,173 - INFO -  * Debugger PIN: 351-228-393

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Servicio de Autenticación - Inicio</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>¡Bienvenido al Servicio de Autenticación!</h1>
+        <p>Este es un sistema de autenticación y gestión de usuarios basado en microservicios.</p>
+        
+        {% if logged_in %}
+            <p>Hola, {{ username }}!</p>
+            <ul>
+                <li><a href="{{ url_for('auth.protected') }}">Panel de Control</a></li>
+                <li><a href="{{ url_for('auth.logout') }}">Cerrar Sesión</a></li>
+            </ul>
+        {% else %}
+            <ul>
+                <li><a href="{{ url_for('auth.login') }}">Iniciar Sesión</a></li>
+                <li><a href="{{ url_for('auth.register') }}">Registrarse</a></li>
+            </ul>
+        {% endif %}
+    </div>
+</body>
+</html>

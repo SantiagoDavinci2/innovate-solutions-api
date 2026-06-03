@@ -1,0 +1,163 @@
+html, body, #root, .App {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; /* Asegurar que padding y border no añadan ancho */
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  background-color: #eef2f5;
+  color: #333;
+  display: flex; /* Usar flexbox para centrar todo el contenido verticalmente */
+  justify-content: center; /* Centrar horizontalmente */
+  align-items: center; /* Centrar verticalmente */
+}
+
+.App {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  width: 100%; /* Asegurar que App ocupe todo el ancho */
+}
+
+.container {
+  max-width: 400px; /* Hacemos el contenedor más estrecho */
+  margin: 3rem auto; /* Más espacio arriba y abajo y centrado horizontalmente */
+  padding: 30px; /* Más padding */
+  background-color: #ffffff;
+  border-radius: 12px; /* Bordes más redondeados */
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1); /* Sombra más pronunciada */
+  text-align: center; /* Centrar el contenido dentro del contenedor */
+  flex-grow: 0; /* No permitir que crezca desproporcionadamente */
+}
+
+h2 {
+  color: #2c3e50;
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 2em;
+  font-weight: 700;
+}
+
+.form-group {
+  margin-bottom: 1.25rem; 
+  text-align: left; 
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 0.6rem;
+  font-weight: 500;
+  color: #555;
+}
+
+.form-group input[type="text"],
+.form-group input[type="password"],
+.form-group input[type="email"],
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid #dcdcdc; 
+  border-radius: 8px; 
+  font-size: 1em;
+  box-sizing: border-box;
+  transition: all 0.3s ease;
+}
+
+.form-group input[type="text"]:focus,
+.form-group input[type="password"]:focus,
+.form-group input[type="email"]:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.2);
+  outline: none;
+}
+
+.btn-primary, .btn-secondary {
+  display: block; 
+  width: 100%; 
+  padding: 12px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1.1em;
+  font-weight: bold;
+  text-align: center;
+  text-decoration: none;
+  transition: background-color 0.3s ease, transform 0.2s ease; 
+  margin-top: 20px; 
+}
+
+.btn-primary {
+  background-color: #007bff;
+  color: white;
+  border: none;
+}
+
+.btn-primary:hover {
+  background-color: #0056b3;
+  transform: translateY(-2px);
+}
+
+.btn-secondary {
+  background-color: #6c757d;
+  color: white;
+  border: none;
+}
+
+.btn-secondary:hover {
+  background-color: #545b62;
+  transform: translateY(-2px);
+}
+
+.btn-logout {
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  padding: 0.6rem 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-left: 1rem;
+  transition: background-color 0.3s ease;
+}
+
+.btn-logout:hover {
+  background-color: #c82333;
+}
+
+.error-message {
+  color: #dc3545;
+  background-color: #fce8e8;
+  border: 1px solid #f5c6cb;
+  padding: 10px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  text-align: center;
+  font-size: 0.9em;
+}
+
+.home-container {
+  text-align: center;
+  padding: 2rem;
+}
+
+.home-container p {
+  margin-bottom: 1rem;
+  font-size: 1.1em;
+}
+
+.home-container a {
+  margin: 0 0.75rem;
+  color: #007bff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.home-container a:hover {
+  color: #0056b3;
+  text-decoration: underline;
+}

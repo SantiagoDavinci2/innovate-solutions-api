@@ -1,0 +1,241 @@
+2025-12-19 15:52:54,115 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-19 15:52:54,115 - INFO - [33mPress CTRL+C to quit[0m
+2025-12-19 15:52:54,116 - INFO -  * Restarting with stat
+2025-12-19 15:52:54,430 - WARNING -  * Debugger is active!
+2025-12-19 15:52:54,433 - INFO -  * Debugger PIN: 498-487-311
+2025-12-19 15:53:43,802 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-19 15:53:43,803 - INFO - [33mPress CTRL+C to quit[0m
+2025-12-19 15:53:43,805 - INFO -  * Restarting with stat
+2025-12-19 15:53:44,167 - WARNING -  * Debugger is active!
+2025-12-19 15:53:44,172 - INFO -  * Debugger PIN: 498-487-311
+2025-12-19 16:43:56,508 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-19 16:43:56,509 - INFO - [33mPress CTRL+C to quit[0m
+2025-12-19 16:43:56,510 - INFO -  * Restarting with stat
+2025-12-19 16:43:56,780 - WARNING -  * Debugger is active!
+2025-12-19 16:43:56,782 - INFO -  * Debugger PIN: 498-487-311
+2025-12-19 20:47:36,440 - ERROR - Not Found: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-12-19 20:47:36,460 - INFO - 127.0.0.1 - - [19/Dec/2025 20:47:36] "[33mPOST /auth/register HTTP/1.1[0m" 404 -
+2025-12-19 20:49:41,052 - WARNING - Register Failed: Missing required fields
+2025-12-19 20:49:41,091 - INFO - 127.0.0.1 - - [19/Dec/2025 20:49:41] "POST /register HTTP/1.1" 200 -
+2025-12-19 20:52:08,081 - ERROR - Not Found: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-12-19 20:52:08,086 - INFO - 127.0.0.1 - - [19/Dec/2025 20:52:08] "[33mPOST /auth/register HTTP/1.1[0m" 404 -
+2025-12-19 20:53:43,052 - INFO -  * Detected change in 'C:\\Users\\ghian\\Desktop\\Plataformas y desarrollo parcial 2\\innovate-solutions-api\\auth_service\\app.py', reloading
+2025-12-19 20:53:43,220 - INFO -  * Restarting with stat
+2025-12-19 20:56:42,077 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-19 20:56:42,077 - INFO - [33mPress CTRL+C to quit[0m
+2025-12-19 20:56:42,078 - INFO -  * Restarting with stat
+2025-12-19 20:56:42,366 - WARNING -  * Debugger is active!
+2025-12-19 20:56:42,371 - INFO -  * Debugger PIN: 498-487-311
+2025-12-19 20:58:17,489 - WARNING - Register Failed: Missing required fields
+2025-12-19 20:58:17,494 - INFO - 127.0.0.1 - - [19/Dec/2025 20:58:17] "POST /auth/register HTTP/1.1" 200 -
+2025-12-19 21:00:57,281 - INFO -  * Detected change in 'C:\\Users\\ghian\\Desktop\\Plataformas y desarrollo parcial 2\\innovate-solutions-api\\auth_service\\routes.py', reloading
+2025-12-19 21:00:57,322 - INFO -  * Restarting with stat
+2025-12-20 14:13:46,454 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-20 14:13:46,455 - INFO - [33mPress CTRL+C to quit[0m
+2025-12-20 14:13:46,457 - INFO -  * Restarting with stat
+2025-12-20 14:13:46,734 - WARNING -  * Debugger is active!
+2025-12-20 14:13:46,737 - INFO -  * Debugger PIN: 351-228-393
+2025-12-20 14:15:49,351 - ERROR - Bad Request: 400 Bad Request: Failed to decode JSON object: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)
+2025-12-20 14:15:49,353 - INFO - 127.0.0.1 - - [20/Dec/2025 14:15:49] "[31m[1mPOST /auth/register HTTP/1.1[0m" 400 -
+2025-12-20 14:16:32,464 - ERROR - Bad Request: 400 Bad Request: Failed to decode JSON object: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)
+2025-12-20 14:16:32,465 - INFO - 127.0.0.1 - - [20/Dec/2025 14:16:32] "[31m[1mPOST /auth/register HTTP/1.1[0m" 400 -
+2025-12-20 14:16:45,035 - ERROR - Bad Request: 400 Bad Request: Failed to decode JSON object: Expecting property name enclosed in double quotes: line 2 column 5 (char 7)
+2025-12-20 14:16:45,035 - INFO - 127.0.0.1 - - [20/Dec/2025 14:16:45] "[31m[1mPOST /auth/register HTTP/1.1[0m" 400 -
+2025-12-20 15:10:09,989 - INFO - User testuser registered with role user
+2025-12-20 15:10:12,218 - INFO - 127.0.0.1 - - [20/Dec/2025 15:10:12] "[35m[1mPOST /auth/register HTTP/1.1[0m" 201 -
+2025-12-20 15:15:46,267 - INFO - User testuser logged in successfully
+2025-12-20 15:15:46,267 - INFO - 127.0.0.1 - - [20/Dec/2025 15:15:46] "POST /auth/login HTTP/1.1" 200 -
+2025-12-20 15:19:43,151 - INFO - 127.0.0.1 - - [20/Dec/2025 15:19:43] "[31m[1mGET /auth/protected HTTP/1.1[0m" 422 -
+2025-12-20 15:20:29,163 - INFO - 127.0.0.1 - - [20/Dec/2025 15:20:29] "[31m[1mGET /auth/protected HTTP/1.1[0m" 422 -
+2025-12-20 15:23:17,565 - INFO - 127.0.0.1 - - [20/Dec/2025 15:23:17] "[31m[1mGET /auth/protected HTTP/1.1[0m" 422 -
+2025-12-20 15:23:21,284 - INFO - 127.0.0.1 - - [20/Dec/2025 15:23:21] "[31m[1mGET /auth/protected HTTP/1.1[0m" 422 -
+2025-12-20 15:23:57,732 - INFO - User testuser logged in successfully
+2025-12-20 15:23:57,733 - INFO - 127.0.0.1 - - [20/Dec/2025 15:23:57] "POST /auth/login HTTP/1.1" 200 -
+2025-12-20 15:26:11,684 - INFO - 127.0.0.1 - - [20/Dec/2025 15:26:11] "[31m[1mGET /auth/protected HTTP/1.1[0m" 422 -
+2025-12-20 15:26:54,622 - INFO - User testuser logged in successfully
+2025-12-20 15:26:54,622 - INFO - 127.0.0.1 - - [20/Dec/2025 15:26:54] "POST /auth/login HTTP/1.1" 200 -
+2025-12-20 15:30:53,003 - INFO - User testuser logged in successfully
+2025-12-20 15:30:53,004 - INFO - 127.0.0.1 - - [20/Dec/2025 15:30:53] "POST /auth/login HTTP/1.1" 200 -
+2025-12-20 17:37:57,341 - INFO - User testuser logged in successfully
+2025-12-20 17:37:57,345 - INFO - 127.0.0.1 - - [20/Dec/2025 17:37:57] "POST /auth/login HTTP/1.1" 200 -
+2025-12-20 17:38:06,224 - INFO - User testuser logged in successfully
+2025-12-20 17:38:06,224 - INFO - 127.0.0.1 - - [20/Dec/2025 17:38:06] "POST /auth/login HTTP/1.1" 200 -
+2025-12-20 17:38:39,574 - INFO - 127.0.0.1 - - [20/Dec/2025 17:38:39] "[35m[1mGET /auth/protected HTTP/1.1[0m" 500 -
+2025-12-20 17:43:36,459 - INFO -  * Detected change in 'C:\\Users\\ghian\\Desktop\\Plataformas y desarrollo parcial 2\\innovate-solutions-api\\auth_service\\app.py', reloading
+2025-12-20 17:43:36,657 - INFO -  * Restarting with stat
+2025-12-20 17:43:37,581 - WARNING -  * Debugger is active!
+2025-12-20 17:43:37,586 - INFO -  * Debugger PIN: 351-228-393
+2025-12-20 17:46:33,086 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-20 17:46:33,086 - INFO - [33mPress CTRL+C to quit[0m
+2025-12-20 17:46:33,087 - INFO -  * Restarting with stat
+2025-12-20 17:46:33,367 - WARNING -  * Debugger is active!
+2025-12-20 17:46:33,369 - INFO -  * Debugger PIN: 351-228-393
+2025-12-20 17:47:36,156 - WARNING - Login Failed: Invalid username
+2025-12-20 17:47:36,157 - INFO - 127.0.0.1 - - [20/Dec/2025 17:47:36] "[31m[1mPOST /auth/login HTTP/1.1[0m" 401 -
+2025-12-20 17:47:51,109 - INFO - 127.0.0.1 - - [20/Dec/2025 17:47:51] "[31m[1mGET /auth/protected HTTP/1.1[0m" 401 -
+2025-12-20 17:53:38,651 - INFO -  * Detected change in 'C:\\Users\\ghian\\Desktop\\Plataformas y desarrollo parcial 2\\innovate-solutions-api\\auth_service\\app.py', reloading
+2025-12-20 17:53:38,737 - INFO -  * Restarting with stat
+2025-12-20 17:53:39,386 - WARNING -  * Debugger is active!
+2025-12-20 17:53:39,390 - INFO -  * Debugger PIN: 351-228-393
+2025-12-20 17:53:49,333 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-20 17:53:49,333 - INFO - [33mPress CTRL+C to quit[0m
+2025-12-20 17:53:49,335 - INFO -  * Restarting with stat
+2025-12-20 17:53:49,639 - WARNING -  * Debugger is active!
+2025-12-20 17:53:49,641 - INFO -  * Debugger PIN: 351-228-393
+2025-12-20 17:53:58,314 - WARNING - Login Failed: Invalid username
+2025-12-20 17:53:58,315 - INFO - 127.0.0.1 - - [20/Dec/2025 17:53:58] "[31m[1mPOST /auth/login HTTP/1.1[0m" 401 -
+2025-12-20 17:54:02,229 - WARNING - Login Failed: Invalid username
+2025-12-20 17:54:02,230 - INFO - 127.0.0.1 - - [20/Dec/2025 17:54:02] "[31m[1mPOST /auth/login HTTP/1.1[0m" 401 -
+2025-12-20 17:54:14,109 - WARNING - Login Failed: Invalid username
+2025-12-20 17:54:14,110 - INFO - 127.0.0.1 - - [20/Dec/2025 17:54:14] "[31m[1mPOST /auth/login HTTP/1.1[0m" 401 -
+2025-12-20 17:54:41,897 - INFO - User testuser registered with role user
+2025-12-20 17:54:43,956 - INFO - 127.0.0.1 - - [20/Dec/2025 17:54:43] "[35m[1mPOST /auth/register HTTP/1.1[0m" 201 -
+2025-12-20 17:54:51,215 - INFO - User testuser logged in successfully
+2025-12-20 17:54:51,216 - INFO - 127.0.0.1 - - [20/Dec/2025 17:54:51] "POST /auth/login HTTP/1.1" 200 -
+2025-12-20 17:55:05,976 - ERROR - User service error: 401 Client Error: UNAUTHORIZED for url: http://localhost:5001/users/testuser
+2025-12-20 17:55:05,977 - INFO - 127.0.0.1 - - [20/Dec/2025 17:55:05] "GET /auth/protected HTTP/1.1" 200 -
+2025-12-20 18:24:47,302 - INFO -  * Detected change in 'C:\\Users\\ghian\\Desktop\\Plataformas y desarrollo parcial 2\\innovate-solutions-api\\auth_service\\routes.py', reloading
+2025-12-20 18:24:47,560 - INFO -  * Restarting with stat
+2025-12-20 18:24:48,045 - WARNING -  * Debugger is active!
+2025-12-20 18:24:48,049 - INFO -  * Debugger PIN: 351-228-393
+2025-12-20 18:25:03,093 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-20 18:25:03,093 - INFO - [33mPress CTRL+C to quit[0m
+2025-12-20 18:25:03,094 - INFO -  * Restarting with stat
+2025-12-20 18:25:03,364 - WARNING -  * Debugger is active!
+2025-12-20 18:25:03,366 - INFO -  * Debugger PIN: 351-228-393
+2025-12-20 18:26:28,430 - WARNING - Login Failed: Invalid username
+2025-12-20 18:26:28,431 - INFO - 127.0.0.1 - - [20/Dec/2025 18:26:28] "[31m[1mPOST /auth/login HTTP/1.1[0m" 401 -
+2025-12-20 18:26:42,154 - INFO - User testuser registered with role user
+2025-12-20 18:26:44,226 - INFO - 127.0.0.1 - - [20/Dec/2025 18:26:44] "[35m[1mPOST /auth/register HTTP/1.1[0m" 201 -
+2025-12-20 18:26:51,218 - WARNING - Register Failed: Username already exists
+2025-12-20 18:26:51,218 - INFO - 127.0.0.1 - - [20/Dec/2025 18:26:51] "[31m[1mPOST /auth/register HTTP/1.1[0m" 409 -
+2025-12-20 18:27:00,144 - INFO - User testuser logged in successfully
+2025-12-20 18:27:00,145 - INFO - 127.0.0.1 - - [20/Dec/2025 18:27:00] "POST /auth/login HTTP/1.1" 200 -
+2025-12-20 18:27:22,382 - ERROR - User service error: 422 Client Error: UNPROCESSABLE ENTITY for url: http://localhost:5001/users/testuser
+2025-12-20 18:27:22,383 - INFO - 127.0.0.1 - - [20/Dec/2025 18:27:22] "GET /auth/protected HTTP/1.1" 200 -
+2025-12-20 19:01:10,908 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-20 19:01:10,909 - INFO - [33mPress CTRL+C to quit[0m
+2025-12-20 19:01:10,911 - INFO -  * Restarting with stat
+2025-12-20 19:01:11,231 - WARNING -  * Debugger is active!
+2025-12-20 19:01:11,234 - INFO -  * Debugger PIN: 351-228-393
+2025-12-20 19:01:45,566 - WARNING - Login Failed: Invalid username
+2025-12-20 19:01:45,568 - INFO - 127.0.0.1 - - [20/Dec/2025 19:01:45] "[31m[1mPOST /auth/login HTTP/1.1[0m" 401 -
+2025-12-20 19:02:40,578 - INFO - User testuser registered with role user
+2025-12-20 19:02:42,641 - INFO - 127.0.0.1 - - [20/Dec/2025 19:02:42] "[35m[1mPOST /auth/register HTTP/1.1[0m" 201 -
+2025-12-20 19:02:51,348 - INFO - User testuser logged in successfully
+2025-12-20 19:02:51,349 - INFO - 127.0.0.1 - - [20/Dec/2025 19:02:51] "POST /auth/login HTTP/1.1" 200 -
+2025-12-20 19:03:09,151 - INFO - 127.0.0.1 - - [20/Dec/2025 19:03:09] "GET /auth/protected HTTP/1.1" 200 -
+2025-12-20 19:07:19,962 - INFO - 127.0.0.1 - - [20/Dec/2025 19:07:19] "[35m[1mPOST /auth/login HTTP/1.1[0m" 500 -
+2025-12-20 19:07:26,898 - INFO - 127.0.0.1 - - [20/Dec/2025 19:07:26] "[35m[1mPOST /auth/login HTTP/1.1[0m" 500 -
+2025-12-20 19:09:07,221 - INFO -  * Detected change in 'C:\\Users\\ghian\\Desktop\\Plataformas y desarrollo parcial 2\\innovate-solutions-api\\auth_service\\config.py', reloading
+2025-12-20 19:09:07,272 - INFO -  * Restarting with stat
+2025-12-20 19:09:08,579 - WARNING -  * Debugger is active!
+2025-12-20 19:09:08,582 - INFO -  * Debugger PIN: 351-228-393
+2025-12-20 19:09:30,333 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-20 19:09:30,333 - INFO - [33mPress CTRL+C to quit[0m
+2025-12-20 19:09:30,334 - INFO -  * Restarting with stat
+2025-12-20 19:09:32,363 - WARNING -  * Debugger is active!
+2025-12-20 19:09:32,370 - INFO -  * Debugger PIN: 351-228-393
+2025-12-20 19:10:17,428 - INFO - User admin logged in successfully
+2025-12-20 19:10:17,429 - INFO - 127.0.0.1 - - [20/Dec/2025 19:10:17] "POST /auth/login HTTP/1.1" 200 -
+2025-12-20 19:16:18,310 - INFO -  * Detected change in 'C:\\Users\\ghian\\Desktop\\Plataformas y desarrollo parcial 2\\innovate-solutions-api\\auth_service\\app.py', reloading
+2025-12-20 19:16:18,359 - INFO -  * Restarting with stat
+2025-12-20 19:16:19,757 - WARNING -  * Debugger is active!
+2025-12-20 19:16:19,759 - INFO -  * Debugger PIN: 351-228-393
+2025-12-20 19:16:45,370 - INFO -  * Detected change in 'C:\\Users\\ghian\\Desktop\\Plataformas y desarrollo parcial 2\\innovate-solutions-api\\user_service\\app.py', reloading
+2025-12-20 19:16:45,419 - INFO -  * Restarting with stat
+2025-12-20 19:16:46,662 - WARNING -  * Debugger is active!
+2025-12-20 19:16:46,665 - INFO -  * Debugger PIN: 351-228-393
+2025-12-20 19:17:07,481 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-20 19:17:07,481 - INFO - [33mPress CTRL+C to quit[0m
+2025-12-20 19:17:07,482 - INFO -  * Restarting with stat
+2025-12-20 19:17:09,050 - WARNING -  * Debugger is active!
+2025-12-20 19:17:09,057 - INFO -  * Debugger PIN: 351-228-393
+2025-12-20 19:18:26,840 - INFO -  * Detected change in 'C:\\Users\\ghian\\Desktop\\Plataformas y desarrollo parcial 2\\innovate-solutions-api\\user_service\\app.py', reloading
+2025-12-20 19:18:26,882 - INFO -  * Restarting with stat
+2025-12-20 19:18:28,233 - WARNING -  * Debugger is active!
+2025-12-20 19:18:28,235 - INFO -  * Debugger PIN: 351-228-393
+2025-12-21 14:50:29,525 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-21 14:50:29,526 - INFO - [33mPress CTRL+C to quit[0m
+2025-12-21 14:50:29,527 - INFO -  * Restarting with stat
+2025-12-21 14:50:30,960 - WARNING -  * Debugger is active!
+2025-12-21 14:50:30,964 - INFO -  * Debugger PIN: 351-228-393
+2025-12-21 15:03:15,667 - INFO - 127.0.0.1 - - [21/Dec/2025 15:03:15] "OPTIONS /auth/login HTTP/1.1" 200 -
+2025-12-21 15:03:15,793 - WARNING - Login Failed: Invalid username
+2025-12-21 15:03:15,795 - INFO - 127.0.0.1 - - [21/Dec/2025 15:03:15] "[31m[1mPOST /auth/login HTTP/1.1[0m" 401 -
+2025-12-21 15:03:40,300 - INFO - 127.0.0.1 - - [21/Dec/2025 15:03:40] "OPTIONS /auth/login HTTP/1.1" 200 -
+2025-12-21 15:03:40,615 - WARNING - Login Failed: Invalid username
+2025-12-21 15:03:40,616 - INFO - 127.0.0.1 - - [21/Dec/2025 15:03:40] "[31m[1mPOST /auth/login HTTP/1.1[0m" 401 -
+2025-12-21 15:03:50,588 - INFO - 127.0.0.1 - - [21/Dec/2025 15:03:50] "OPTIONS /auth/login HTTP/1.1" 200 -
+2025-12-21 15:03:51,636 - INFO - User admin logged in successfully
+2025-12-21 15:03:51,637 - INFO - 127.0.0.1 - - [21/Dec/2025 15:03:51] "POST /auth/login HTTP/1.1" 200 -
+2025-12-21 15:04:22,221 - INFO - 127.0.0.1 - - [21/Dec/2025 15:04:22] "OPTIONS /auth/login HTTP/1.1" 200 -
+2025-12-21 15:04:22,456 - WARNING - Login Failed: Invalid username
+2025-12-21 15:04:22,457 - INFO - 127.0.0.1 - - [21/Dec/2025 15:04:22] "[31m[1mPOST /auth/login HTTP/1.1[0m" 401 -
+2025-12-21 15:07:05,134 - INFO -  * Detected change in 'C:\\Users\\ghian\\Desktop\\Plataformas y desarrollo parcial 2\\innovate-solutions-api\\auth_service\\routes.py', reloading
+2025-12-21 15:07:05,320 - INFO -  * Restarting with stat
+2025-12-21 15:07:06,927 - WARNING -  * Debugger is active!
+2025-12-21 15:07:06,931 - INFO -  * Debugger PIN: 351-228-393
+2025-12-21 15:07:25,734 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-21 15:07:25,734 - INFO - [33mPress CTRL+C to quit[0m
+2025-12-21 15:07:25,736 - INFO -  * Restarting with stat
+2025-12-21 15:07:27,237 - WARNING -  * Debugger is active!
+2025-12-21 15:07:27,240 - INFO -  * Debugger PIN: 351-228-393
+2025-12-21 15:07:59,658 - INFO - 127.0.0.1 - - [21/Dec/2025 15:07:59] "OPTIONS /auth/register HTTP/1.1" 200 -
+2025-12-21 15:07:59,917 - WARNING - Register Failed: Missing required fields
+2025-12-21 15:07:59,917 - INFO - 127.0.0.1 - - [21/Dec/2025 15:07:59] "[31m[1mPOST /auth/register HTTP/1.1[0m" 400 -
+2025-12-21 15:14:59,220 - INFO - 127.0.0.1 - - [21/Dec/2025 15:14:59] "OPTIONS /auth/register HTTP/1.1" 200 -
+2025-12-21 15:15:00,173 - INFO - User newuser registered with role user in Auth Service.
+2025-12-21 15:15:02,259 - ERROR - Error creating user in User Service: 404 Client Error: NOT FOUND for url: http://localhost:5001/users
+2025-12-21 15:15:02,260 - INFO - 127.0.0.1 - - [21/Dec/2025 15:15:02] "[35m[1mPOST /auth/register HTTP/1.1[0m" 500 -
+2025-12-21 15:15:16,212 - INFO - 127.0.0.1 - - [21/Dec/2025 15:15:16] "OPTIONS /auth/login HTTP/1.1" 200 -
+2025-12-21 15:15:16,474 - WARNING - Login Failed: Invalid username
+2025-12-21 15:15:16,474 - INFO - 127.0.0.1 - - [21/Dec/2025 15:15:16] "[31m[1mPOST /auth/login HTTP/1.1[0m" 401 -
+2025-12-21 15:16:28,639 - INFO - 127.0.0.1 - - [21/Dec/2025 15:16:28] "OPTIONS /auth/register HTTP/1.1" 200 -
+2025-12-21 15:16:29,666 - INFO - User newuser registered with role user in Auth Service.
+2025-12-21 15:16:31,713 - ERROR - Error creating user in User Service: 404 Client Error: NOT FOUND for url: http://localhost:5001/users
+2025-12-21 15:16:31,714 - INFO - 127.0.0.1 - - [21/Dec/2025 15:16:31] "[35m[1mPOST /auth/register HTTP/1.1[0m" 500 -
+2025-12-21 18:26:27,962 - INFO -  * Detected change in 'C:\\Users\\ghian\\Desktop\\Plataformas y desarrollo parcial 2\\innovate-solutions-api\\auth_service\\routes.py', reloading
+2025-12-21 18:26:28,187 - INFO -  * Restarting with stat
+2025-12-21 18:26:29,819 - WARNING -  * Debugger is active!
+2025-12-21 18:26:29,823 - INFO -  * Debugger PIN: 351-228-393
+2025-12-21 18:27:05,787 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-21 18:27:05,787 - INFO - [33mPress CTRL+C to quit[0m
+2025-12-21 18:27:05,788 - INFO -  * Restarting with stat
+2025-12-21 18:27:07,006 - WARNING -  * Debugger is active!
+2025-12-21 18:27:07,009 - INFO -  * Debugger PIN: 351-228-393
+2025-12-21 18:27:22,510 - INFO - 127.0.0.1 - - [21/Dec/2025 18:27:22] "OPTIONS /auth/register HTTP/1.1" 200 -
+2025-12-21 18:27:23,540 - INFO - User newuser registered with role user in Auth Service.
+2025-12-21 18:27:25,590 - ERROR - Error creating user in User Service: 404 Client Error: NOT FOUND for url: http://localhost:5001/users
+2025-12-21 18:27:25,591 - INFO - 127.0.0.1 - - [21/Dec/2025 18:27:25] "[35m[1mPOST /auth/register HTTP/1.1[0m" 500 -
+2025-12-21 21:25:05,386 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-21 21:25:05,386 - INFO - [33mPress CTRL+C to quit[0m
+2025-12-21 21:25:05,387 - INFO -  * Restarting with stat
+2025-12-21 21:25:06,700 - WARNING -  * Debugger is active!
+2025-12-21 21:25:06,704 - INFO -  * Debugger PIN: 351-228-393
+2025-12-21 21:25:42,347 - INFO -  * Detected change in 'C:\\Users\\ghian\\Desktop\\Plataformas y desarrollo parcial 2\\innovate-solutions-api\\user_service\\routes.py', reloading
+2025-12-21 21:25:42,396 - INFO -  * Restarting with stat
+2025-12-21 21:25:43,638 - WARNING -  * Debugger is active!
+2025-12-21 21:25:43,640 - INFO -  * Debugger PIN: 351-228-393
+2025-12-21 21:27:19,774 - INFO - 127.0.0.1 - - [21/Dec/2025 21:27:19] "OPTIONS /auth/register HTTP/1.1" 200 -
+2025-12-21 21:27:20,362 - INFO - User newuser registered with role user in Auth Service.
+2025-12-21 21:27:22,413 - INFO - User newuser profile created in User Service.
+2025-12-21 21:27:22,414 - INFO - 127.0.0.1 - - [21/Dec/2025 21:27:22] "[35m[1mPOST /auth/register HTTP/1.1[0m" 201 -
+2025-12-21 21:27:33,606 - INFO - 127.0.0.1 - - [21/Dec/2025 21:27:33] "OPTIONS /auth/login HTTP/1.1" 200 -
+2025-12-21 21:27:34,171 - INFO - User newuser logged in successfully
+2025-12-21 21:27:34,171 - INFO - 127.0.0.1 - - [21/Dec/2025 21:27:34] "POST /auth/login HTTP/1.1" 200 -
